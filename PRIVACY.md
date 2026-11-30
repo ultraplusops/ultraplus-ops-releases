@@ -41,7 +41,7 @@ The service stores the licence id, device id, device name and the dates each dev
 
 ## Update checks
 
-Unless you turn it off (Settings → About → *Check for updates automatically*), the app reads one small file, `latest.json`, from our public releases page on GitHub (github.com/jafarRED/ultraplus-ops-releases) a minute after it starts and then once a day, and again when you press *Check now*. The request carries no account, device id, licence, version or data about your systems; like any web request, GitHub (which hosts the file) sees your IP address and a generic user agent ("tauri-plugin-updater"), under GitHub's own privacy statement. We do not receive these requests. When you choose Install, the new package is downloaded from the same GitHub release and checked against our update signature before it is installed.
+Unless you turn it off (Settings → About → *Check for updates automatically*), the app reads one small file, `latest.json`, from our public releases page on GitHub (github.com/ultraplusops/ultraplus-ops-releases) a minute after it starts and then once a day, and again when you press *Check now*. The request carries no account, device id, licence, version or data about your systems; like any web request, GitHub (which hosts the file) sees your IP address and a generic user agent ("tauri-plugin-updater"), under GitHub's own privacy statement. We do not receive these requests. When you choose Install, the new package is downloaded from the same GitHub release and checked against our update signature before it is installed.
 
 ## Our website and payments
 
