@@ -2,9 +2,9 @@
 
 **Draft for the free beta, written from standard terms. Not legal advice; to be reviewed by a qualified lawyer before paid plans launch.**
 
-Version: beta-2, 2026-12-02
+Version: beta-3, 2026-12-03
 
-This agreement is between you and Mahammad Jafar ("we"), the author of UltraPlus Ops ("the Software"). By installing or using the Software you agree to it. If you do not agree, do not install or use the Software.
+This agreement is between you and UltraPlus Ops, operated by Mahammad Jafar ("we"), the author of the UltraPlus Ops software ("the Software"). By installing or using the Software you agree to it. If you do not agree, do not install or use the Software.
 
 ## 1. Licence
 
