@@ -2,7 +2,7 @@
 
 **Draft for the free beta. Not legal advice; to be reviewed before paid plans launch. It describes the app as built today; update it in the same change as any new network call.**
 
-Version: beta-3, 2026-11-30. Controller: Mahammad Jafar, mdjafar.devops@gmail.com.
+Version: beta-4, 2026-12-02. Controller: Mahammad Jafar, support@ultraplusops.com.
 
 ## The short version
 
@@ -49,7 +49,7 @@ The website (ultraplusops.com) is covered by its own notice. Paid plans are sold
 
 ## Your choices and rights
 
-You can delete all local data by uninstalling the app and removing its application data folder, and remove saved secrets from your OS keyring. For anything we hold about you (only if you have bought a licence or emailed us), write to mdjafar.devops@gmail.com to access, correct or delete it.
+You can delete all local data by uninstalling the app and removing its application data folder, and remove saved secrets from your OS keyring. For anything we hold about you (only if you have bought a licence or emailed us), write to support@ultraplusops.com to access, correct or delete it.
 
 ## Changes
 

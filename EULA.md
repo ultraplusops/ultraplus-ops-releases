@@ -2,7 +2,7 @@
 
 **Draft for the free beta, written from standard terms. Not legal advice; to be reviewed by a qualified lawyer before paid plans launch.**
 
-Version: beta-1, 2026-11-15
+Version: beta-2, 2026-12-02
 
 This agreement is between you and Mahammad Jafar ("we"), the author of UltraPlus Ops ("the Software"). By installing or using the Software you agree to it. If you do not agree, do not install or use the Software.
 
@@ -57,4 +57,4 @@ You may stop using the Software at any time and uninstall it. This licence ends 
 - Export: you are responsible for complying with the export and sanctions laws that apply to you.
 - Governing law: the laws of India, with the courts of Hyderabad, India having jurisdiction, unless the law where you live gives you the right to bring a claim there.
 - If a part of this agreement cannot be enforced, the rest still applies.
-- Contact: mdjafar.devops@gmail.com.
+- Contact: support@ultraplusops.com (security reports: security@ultraplusops.com).

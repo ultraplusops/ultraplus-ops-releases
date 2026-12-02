@@ -63,5 +63,5 @@ The update check sends nothing about you or your systems; see [PRIVACY.md](PRIVA
 
 ## Report a security issue
 
-Email **mdjafar.devops@gmail.com** with "Security" in the subject. Please do not open a public
+Email **security@ultraplusops.com** with "Security" in the subject. Please do not open a public
 issue for a vulnerability.
