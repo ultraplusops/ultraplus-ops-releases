@@ -1,8 +1,8 @@
 # UltraPlus Ops Privacy Policy
 
-**Draft for the free beta. Not legal advice; to be reviewed before paid plans launch. It describes the app as built today; update it in the same change as any new network call.**
+**Draft. Not legal advice; to be reviewed before paid plans launch. It describes the app as built today; update it in the same change as any new network call.**
 
-Version: beta-5, 2026-12-03. Controller: UltraPlus Ops, operated by Mahammad Jafar, support@ultraplusops.com.
+Version: privacy-6, 2026-12-05. Controller: UltraPlus Ops, operated by Sufia Anjum, support@ultraplusops.com.
 
 ## The short version
 

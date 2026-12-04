@@ -1,16 +1,16 @@
 # UltraPlus Ops End User Licence Agreement
 
-**Draft for the free beta, written from standard terms. Not legal advice; to be reviewed by a qualified lawyer before paid plans launch.**
+**Draft, written from standard terms. Not legal advice; to be reviewed by a qualified lawyer before paid plans launch.**
 
-Version: beta-3, 2026-12-03
+Version: eula-4, 2026-12-05
 
-This agreement is between you and UltraPlus Ops, operated by Mahammad Jafar ("we"), the author of the UltraPlus Ops software ("the Software"). By installing or using the Software you agree to it. If you do not agree, do not install or use the Software.
+This agreement is between you and UltraPlus Ops, operated by Sufia Anjum ("we"), which owns and licenses the UltraPlus Ops software ("the Software"). By installing or using the Software you agree to it. If you do not agree, do not install or use the Software.
 
 ## 1. Licence
 
 We grant you a personal, non-exclusive, non-transferable, revocable licence to install and use the Software on devices you own or control, for your own work, including work for your employer or clients.
 
-During the beta the Software is free of charge. Paid plans, when offered, will have their own terms of sale, and features marked as paid will require a valid licence key. Each device gets a 30-day trial of the paid features, once. Without a licence, the free plan then includes one Kubernetes cluster at a time, which you may change a limited number of times.
+Until 3 March 2027 every feature of the Software is free of charge. Paid plans, when offered, will have their own terms of sale, and features marked as paid will require a valid licence key. Each device gets a 30-day trial of the paid features, once. Without a licence, the free plan then includes one Kubernetes cluster at a time, which you may change a limited number of times.
 
 A licence key is for one person, on up to three devices that person uses. The Software may enforce this by activating each device with our licence service; you can free a device in Settings → Licence, and a device unused for 60 days is freed automatically. Do not share a key; a key used beyond that may be revoked. When a licence expires, paid features stop after a 30-day grace period; the free features and your data keep working.
 
@@ -41,7 +41,7 @@ We may release updates. Updates may change features. If the Software checks for 
 
 ## 7. No warranty
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND THAT IT WILL BE ERROR-FREE OR UNINTERRUPTED. THIS IS A BETA. Keep your own backups and review commands before running them on production systems.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND THAT IT WILL BE ERROR-FREE OR UNINTERRUPTED. THIS IS EARLY-STAGE SOFTWARE. Keep your own backups and review commands before running them on production systems.
 
 ## 8. Limitation of liability
 
